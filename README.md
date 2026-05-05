@@ -210,7 +210,7 @@ docs/images/
 
 ### 🔄 Autoload Dump
 
-![Autoload](docs/images/autodump.png)
+![Autoload](docs/images/dump.png)
 ![AutoloadComp](docs/images/dumpcode.png)
 
 ---
@@ -254,21 +254,6 @@ use App\User;  // ✔️ correcto
 
 ---
 
-## 13. Gitignore y Buenas Prácticas
-
-```gitignore
-/vendor
-/.env
-```
-
-📌 No subir `vendor/` porque:
-
-- Se regenera con:
-```bash
-composer install
-```
-
----
 
 ## 14. Conclusiones
 
